@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phenias Patrick Fedrick | Accountant, Auditor, Founder and Youth Mentor in Tabora</title>
+<meta name="claude:search" content="A personal portfolio website with a warm cream and deep green design and honey accents. It introduces an accountant, auditor and community founder with an about section, ventures, experience timeline, education, skills and contact links. It can be switched between English and Swahili. Similar to a one-page professional profile or personal brand site.">
+<meta name="description" content="Phenias Patrick Fedrick is an accountant, auditor and tax consultant in Tabora, Tanzania. Founder of Phenicate Benevolent Hands Foundation and Phenicate Pay Point, youth mentor and digital creator.">
+<meta property="og:title" content="Phenias Patrick Fedrick | Tabora, Tanzania">
+<meta property="og:description" content="Disciplined with numbers. Devoted to people. Accountant, auditor, founder and youth mentor.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FAF6EC;
+  --paper2:#F2EBD9;
+  --card:#FFFFFF;
+  --forest:#173F31;
+  --forest2:#1F5441;
+  --ink:#1C2A24;
+  --muted:#52615A;
+  --honey:#B87A12;
+  --honey-soft:#F3DFB4;
+  --line:#E3D9BF;
+  --display:'Fraunces',Georgia,serif;
+  --body:'Manrope',system-ui,sans-serif;
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--body);font-size:17px;line-height:1.65;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--honey);margin-bottom:14px}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(32px,4.6vw,48px);line-height:1.12;color:var(--forest);margin-bottom:18px;letter-spacing:-.01em}
+h3{font-family:var(--display);font-weight:600;color:var(--forest);line-height:1.25}
+.lead{font-size:19px;color:var(--muted);max-width:660px}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(250,246,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:var(--display);font-weight:700;font-size:20px;color:var(--forest);text-decoration:none}
+.brand span{color:var(--honey)}
+.links{display:flex;align-items:center;gap:26px}
+.links a{font-size:14px;font-weight:600;text-decoration:none;color:var(--muted);transition:color .2s}
+.links a:hover{color:var(--forest)}
+.lang{display:flex;border:1.5px solid var(--forest);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;font:700 12px var(--body);padding:6px 12px;cursor:pointer;color:var(--forest);letter-spacing:.06em}
+.lang button.on{background:var(--forest);color:#fff}
+.menu-btn{display:none;background:none;border:0;font-size:26px;color:var(--forest);cursor:pointer}
+.btn{display:inline-block;font:700 15px var(--body);padding:14px 26px;border-radius:999px;text-decoration:none;transition:transform .2s,background .2s}
+.btn.solid{background:var(--forest);color:#fff}
+.btn.solid:hover{background:var(--forest2);transform:translateY(-2px)}
+.btn.ghost{border:1.5px solid var(--forest);color:var(--forest)}
+.btn.ghost:hover{background:var(--forest);color:#fff}
+
+/* HERO */
+.hero{padding:72px 0 88px;background:
+  radial-gradient(900px 420px at 85% 0%,var(--honey-soft),transparent 70%),var(--paper)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--forest);border:1.5px solid var(--forest);padding:7px 14px;border-radius:999px;margin-bottom:26px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(40px,6.2vw,74px);line-height:1.04;color:var(--forest);letter-spacing:-.02em;margin-bottom:24px}
+h1 em{font-style:italic;font-weight:600;color:var(--honey)}
+.hero p.lead{margin-bottom:34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.portrait{width:100%;max-width:340px;margin-left:auto;position:relative;aspect-ratio:4/5;border-radius:240px 240px 28px 28px;background:linear-gradient(160deg,var(--forest2),var(--forest));display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 30px 60px -28px rgba(23,63,49,.55)}
+.portrait::after{content:"";position:absolute;inset:14px;border:1.5px solid rgba(243,223,180,.5);border-radius:226px 226px 16px 16px;pointer-events:none}
+.portrait .mono{font-family:var(--display);font-weight:700;font-size:120px;color:var(--honey-soft);letter-spacing:-.03em}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);background:var(--paper);color:var(--forest);font-size:13px;font-weight:700;padding:8px 16px;border-radius:999px;white-space:nowrap;z-index:2}
+
+/* FACT STRIP */
+.facts{background:var(--forest);color:#fff;padding:34px 0}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.fact b{display:block;font-family:var(--display);font-size:38px;font-weight:700;color:var(--honey-soft);line-height:1.1}
+.fact span{font-size:14px;color:#D5E3DC}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.about p{margin-bottom:18px;color:var(--ink)}
+.motto{border-left:4px solid var(--honey);padding:6px 0 6px 20px;font-family:var(--display);font-style:italic;font-size:22px;color:var(--forest);line-height:1.45}
+.motto small{display:block;margin-top:10px;font:600 13px var(--body);font-style:normal;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+
+/* PILLARS */
+.pillars{background:var(--paper2)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:42px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(23,63,49,.35)}
+.card .num{font-family:var(--display);font-size:15px;font-weight:700;color:var(--honey);margin-bottom:12px;letter-spacing:.1em}
+.card h3{font-size:23px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{font-size:12.5px;font-weight:600;color:var(--forest);background:var(--honey-soft);padding:5px 12px;border-radius:999px}
+
+/* VENTURES */
+.venture{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;margin-top:42px}
+.venture+.venture{margin-top:28px}
+.v-side{padding:44px 40px;background:var(--forest);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.v-side h3{color:#fff;font-size:30px}
+.v-side .motto2{font-family:var(--display);font-style:italic;color:var(--honey-soft);font-size:20px}
+.v-side .role{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--honey-soft);margin-bottom:10px}
+.v-main{padding:44px 40px}
+.v-main p{margin-bottom:16px;color:var(--ink)}
+.v-main ul{list-style:none;margin:18px 0}
+.v-main li{padding-left:26px;position:relative;margin-bottom:10px;color:var(--muted);font-size:16px}
+.v-main li::before{content:"";position:absolute;left:0;top:11px;width:12px;height:2px;background:var(--honey)}
+.partners{margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.partners h4{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+
+/* TIMELINE */
+.timeline{position:relative;margin-top:44px;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.t-item{position:relative;margin-bottom:34px}
+.t-item::before{content:"";position:absolute;left:-34px;top:7px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--honey)}
+.t-date{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--honey)}
+.t-item h3{font-size:22px;margin:4px 0 2px}
+.t-org{font-weight:600;color:var(--muted);font-size:15px;margin-bottom:8px}
+.t-item p{color:var(--muted);font-size:16px;max-width:720px}
+
+/* EDUCATION + SKILLS */
+.edu{background:var(--paper2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:42px}
+.edu .card h3{font-size:21px}
+.edu .card .meta{font-weight:600;color:var(--muted);font-size:15px;margin:4px 0 12px}
+.edu .badge{display:inline-block;font-size:12.5px;font-weight:700;color:var(--forest);background:var(--honey-soft);padding:5px 12px;border-radius:999px;margin-bottom:12px}
+
+/* VOICE */
+.voice{background:var(--forest);color:#fff}
+.voice h2{color:#fff}
+.voice .eyebrow{color:var(--honey-soft)}
+.voice .lead{color:#D5E3DC}
+.voice-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.voice blockquote{font-family:var(--display);font-style:italic;font-size:clamp(24px,3.2vw,34px);line-height:1.35;color:var(--honey-soft);margin-bottom:22px}
+.themes{display:flex;flex-direction:column;gap:12px}
+.theme{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:16px 20px}
+.theme b{display:block;font-family:var(--display);font-size:18px;color:#fff}
+.theme span{font-size:14.5px;color:#D5E3DC}
+.now{margin-top:44px;border:1.5px dashed rgba(243,223,180,.6);border-radius:var(--radius);padding:24px 28px}
+.now b{color:var(--honey-soft);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.now p{margin-top:6px;color:#fff}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact-list{display:grid;gap:14px}
+.c-row{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;text-decoration:none;transition:border-color .2s,transform .2s}
+.c-row:hover{border-color:var(--honey);transform:translateX(4px)}
+.c-row i{font-style:normal;width:42px;height:42px;border-radius:50%;background:var(--forest);color:var(--honey-soft);display:flex;align-items:center;justify-content:center;font:700 13px var(--body);flex:none}
+.c-row small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.c-row span{font-weight:600;color:var(--forest);word-break:break-all}
+.ways li{list-style:none;margin:0 0 14px;padding-left:26px;position:relative;color:var(--ink)}
+.ways li::before{content:"";position:absolute;left:0;top:12px;width:12px;height:2px;background:var(--honey)}
+footer{border-top:1px solid var(--line);padding:34px 0;font-size:14px;color:var(--muted);text-align:center}
+footer b{color:var(--forest);font-family:var(--display)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* RESPONSIVE */
+@media (max-width:900px){
+  section{padding:68px 0}
+  .links{position:fixed;inset:68px 0 auto 0;background:var(--paper);flex-direction:column;align-items:flex-start;gap:0;padding:8px 24px 22px;border-bottom:1px solid var(--line);display:none}
+  .links.open{display:flex}
+  .links a{padding:13px 0;width:100%;font-size:16px}
+  .menu-btn{display:block}
+  .hero-grid,.about-grid,.venture,.two,.voice-grid,.contact-grid{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr}
+  .facts-grid{grid-template-columns:repeat(2,1fr)}
+  .portrait{max-width:340px;margin:0 auto}
+  .v-side,.v-main{padding:32px 26px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">Phenias <span>Fedrick</span></a>
+    <div class="links" id="links">
+      <a href="#about" data-sw="Kuhusu">About</a>
+      <a href="#work" data-sw="Kazi">Work</a>
+      <a href="#experience" data-sw="Uzoefu">Experience</a>
+      <a href="#education" data-sw="Elimu">Education</a>
+      <a href="#voice" data-sw="Sauti">Voice</a>
+      <a href="#contact" data-sw="Mawasiliano">Contact</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button id="b-en" class="on" type="button">EN</button>
+        <button id="b-sw" type="button">SW</button>
+      </div>
+    </div>
+    <button class="menu-btn" id="menu" aria-label="Menu" type="button">&#9776;</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kicker" data-sw="Mhasibu na Mkaguzi · Mwanzilishi · Mshauri wa Vijana">Accountant &amp; Auditor · Founder · Youth Mentor</div>
+      <h1 data-sw="Makini na <em>namba</em>. Moyo kwa <em>watu</em>.">Disciplined with <em>numbers</em>. Devoted to <em>people</em>.</h1>
+      <p class="lead" data-sw="Mimi ni mhasibu na mkaguzi hapa Tabora, ninayefanya kazi kwa moyo wa kutumikia. Ofisini nashughulika na hesabu, ukaguzi na kodi. Nje ya ofisi naendesha taasisi ya kusaidia watoto na vijana, huduma ya malipo ya hapa mtaani, na sauti inayowaambia vijana kwamba kusudi lao lina thamani ya kulitafuta.">I am an accountant and auditor in Tabora who works with a servant's heart. At the desk I handle accounts, audits and tax. Beyond it I run a foundation for children and youth, a local pay point, and a voice that tells young people their purpose is worth discovering.</p>
+      <div class="cta">
+        <a class="btn solid" href="#work" data-sw="Tazama kazi zangu">See my work</a>
+        <a class="btn ghost" href="#contact" data-sw="Wasiliana nami">Get in touch</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="mono">PF</div>
+      <img src="phenias.jpg" alt="Phenias Patrick Fedrick in a blue suit" width="444" height="444" style="object-position:50% 20%">
+      <div class="tag">Tabora, Tanzania</div>
+    </div>
+  </div>
+</header>
+
+<div class="facts">
+  <div class="wrap facts-grid">
+    <div class="fact"><b>2020</b><span data-sw="Mwaka nilipoanza kazi ya uhasibu na ukaguzi">Year I began accounting and audit practice</span></div>
+    <div class="fact"><b>2</b><span data-sw="Biashara na taasisi nilizoanzisha">Ventures founded: a foundation and a pay point</span></div>
+    <div class="fact"><b>8</b><span data-sw="Washirika wa Msimu wa III wa huduma kwa jamii">Partners behind the Season III outreach</span></div>
+    <div class="fact"><b>3.6</b><span data-sw="GPA, Daraja la Pili la Juu, Mzumbe">GPA, Upper Second Class, Mzumbe</span></div>
+  </div>
+</div>
+
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <div class="rv">
+      <div class="eyebrow" data-sw="Kuhusu mimi">About me</div>
+      <h2 data-sw="Namba zinaweka nidhamu. Kusudi linatoa mwelekeo.">Numbers give discipline. Purpose gives direction.</h2>
+      <div class="motto" data-sw="Kufundisha Ukweli · Kuandika Maono · Kusema Uzima · Kuwahamasisha Vijana Kugundua Kusudi na Kuikamilisha Hatima.">
+        Teaching Truth · Writing Vision · Speaking Life · Inspiring Youth to discover Purpose and maximize Destiny.
+        <small data-sw="Dira yangu">My compass</small>
+      </div>
+    </div>
+    <div class="rv">
+      <p data-sw="Naitwa Phenias Patrick Fedrick, ninaishi na kufanya kazi Tabora. Nina shahada ya Usimamizi wa Uzalishaji na Uendeshaji kutoka Chuo Kikuu Mzumbe, na tangu Desemba 2020 nafanya kazi ya uhasibu, ukaguzi na ushauri wa kodi katika Phares K. Songo &amp; Co.">I am Phenias Patrick Fedrick, based and working in Tabora. I hold a degree in Production and Operations Management from Mzumbe University, and since December 2020 I have worked in accounting, auditing and tax consulting at Phares K. Songo &amp; Co.</p>
+      <p data-sw="Elimu yangu ya uendeshaji na usimamizi wa ubora ilinifundisha kupenda mifumo inayofanya kazi. Imani na moyo wa kuhudumia vilinifundisha kwa nini mifumo hiyo ipo: kwa ajili ya watu.">My training in operations and quality control taught me to love systems that work. My faith and a heart to serve taught me why those systems exist: for people.</p>
+      <p data-sw="Ndiyo maana nilianzisha Phenicate Benevolent Hands Foundation kusaidia watoto na vijana wanaohitaji, na Phenicate Pay Point kama huduma ya karibu kwa jamii. Kupitia video na maandiko kwa Kiswahili na Kiingereza, nawakumbusha vijana nidhamu, ukuaji wa akili na thamani ya kusudi.">That is why I started Phenicate Benevolent Hands Foundation to support children and youth in need, and Phenicate Pay Point as a service close to the community. Through videos and writing in Swahili and English, I remind young people about discipline, mental growth and the worth of purpose.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pillars">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow" data-sw="Ninachofanya">What I do</div>
+      <h2 data-sw="Maeneo matatu ya kazi yangu">Three strands, one life of service</h2>
+    </div>
+    <div class="cards3">
+      <div class="card rv">
+        <div class="num">01</div>
+        <h3 data-sw="Fedha na Ushauri">Finance &amp; Advisory</h3>
+        <p data-sw="Uhasibu, ukaguzi na ushauri wa kodi kwa wateja wa Phares K. Songo &amp; Co, kwa usahihi, uwazi na uaminifu.">Accounting, auditing and tax consulting for clients of Phares K. Songo &amp; Co, with accuracy, transparency and integrity.</p>
+        <div class="chips"><span class="chip" data-sw="Ukaguzi">Auditing</span><span class="chip" data-sw="Uhasibu">Accounting</span><span class="chip" data-sw="Kodi">Tax</span></div>
+      </div>
+      <div class="card rv">
+        <div class="num">02</div>
+        <h3 data-sw="Huduma kwa Jamii">Service &amp; Community</h3>
+        <p data-sw="Naratibu Phenicate Benevolent Hands Foundation: kuhamasisha wadau, kuchangisha na kufikisha msaada kwa watoto na vijana wa Tabora.">I coordinate Phenicate Benevolent Hands Foundation: rallying partners, raising support and getting it to children and youth in Tabora.</p>
+        <div class="chips"><span class="chip" data-sw="Programu">Programmes</span><span class="chip" data-sw="Ushirikiano">Partnerships</span><span class="chip" data-sw="Uchangishaji">Fundraising</span></div>
+      </div>
+      <div class="card rv">
+        <div class="num">03</div>
+        <h3 data-sw="Sauti na Ushauri wa Vijana">Voice &amp; Mentorship</h3>
+        <p data-sw="Ujumbe wa kila siku kuhusu ukuaji wa akili, nidhamu na kusudi, kwa Kiswahili na Kiingereza, mtandaoni na jukwaani.">Daily messages on mental growth, discipline and purpose, in Swahili and English, online and on stage.</p>
+        <div class="chips"><span class="chip" data-sw="Ushauri wa vijana">Youth mentoring</span><span class="chip" data-sw="Kuzungumza">Public speaking</span><span class="chip" data-sw="Maudhui">Content</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow" data-sw="Kazi na Matokeo">Ventures &amp; Impact</div>
+      <h2 data-sw="Mambo niliyoyaanzisha">Things I started because someone needed them</h2>
+    </div>
+
+    <div class="venture rv">
+      <div class="v-side">
+        <div>
+          <div class="role" data-sw="Mwanzilishi na Mratibu Mkuu wa Programu">Founder &amp; Head of Programmes</div>
+          <h3>Phenicate Benevolent Hands Foundation</h3>
+        </div>
+        <div class="motto2">Hope, Care and Support<br>Fanya Mkono Mwema</div>
+      </div>
+      <div class="v-main">
+        <p data-sw="Taasisi ya kijamii mjini Tabora inayosaidia watoto na vijana wanaohitaji ili wafikie uwezo na kusudi lao.">A community initiative in Tabora that supports children and youth in need so they can reach their potential and purpose.</p>
+        <ul>
+          <li data-sw="Msimu wa III wa Huduma kwa Jamii (26 Septemba 2026): msaada kwa watoto katika Kituo cha Kulelea Watoto cha Kazima na Ifucha.">Season III Charity Outreach (26 September 2026): support for children at Kazima Children's Home and in Ifucha.</li>
+          <li data-sw="Kuhamasisha wadau wa hapa Tabora kuchangia na kushiriki moja kwa moja.">Mobilised Tabora businesses and groups to give and take part directly.</li>
+          <li data-sw="Michango ya kusaidia kuezeka maeneo ya ibada.">Fundraising to help roof local places of worship.</li>
+        </ul>
+        <div class="partners">
+          <h4 data-sw="Washirika wa Msimu wa III">Season III partners</h4>
+          <div class="chips">
+            <span class="chip">JEM'S Speakers Club</span><span class="chip">Phares K. Songo &amp; Co</span><span class="chip">Kwa Ticha Shop</span><span class="chip">G &amp; Ray Traders</span><span class="chip">Parasol Security Co. Ltd</span><span class="chip">Koronzo Honey Supplies Ltd</span><span class="chip">A3 Skynex Cargo Ltd</span><span class="chip">Abidech Co. Ltd</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="venture rv">
+      <div class="v-side">
+        <div>
+          <div class="role" data-sw="Mwanzilishi">Founder</div>
+          <h3>Phenicate Pay Point</h3>
+        </div>
+        <div class="motto2" data-sw="Huduma ya malipo iliyo karibu na jamii">Payment services close to the community</div>
+      </div>
+      <div class="v-main">
+        <p data-sw="Huduma ya fedha na malipo mjini Tabora, iliyoanzishwa kurahisisha miamala ya kila siku kwa wananchi.">A financial and payment services business in Tabora, started to make everyday transactions easier for the people around it.</p>
+        <ul>
+          <li data-sw="Hutumika kama kituo rasmi cha kupokea michango ya kampeni za taasisi.">Serves as the official collection point for the foundation's fundraising campaigns.</li>
+          <li data-sw="Inaunganisha ujuzi wangu wa fedha na lengo la kuhudumia jamii.">Joins my finance skills to the aim of serving the community.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" style="background:var(--paper2)">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow" data-sw="Uzoefu">Experience</div>
+      <h2 data-sw="Safari ya kazi">Where I have worked and led</h2>
+    </div>
+    <div class="timeline">
+      <div class="t-item rv">
+        <div class="t-date" data-sw="Hadi sasa">Present</div>
+        <h3 data-sw="Katibu Mkuu">General Secretary</h3>
+        <div class="t-org">JEM'S Speakers Club (JSC), Tabora</div>
+        <p data-sw="Naratibu shughuli za klabu ya wazungumzaji na kusaidia kuandaa mikutano ya kujenga viongozi, ikiwemo mjini Tabora.">Support the running of a speakers club that builds young leaders, and help organise its engagements in Tabora.</p>
+      </div>
+      <div class="t-item rv">
+        <div class="t-date" data-sw="2020 hadi sasa">Dec 2020 · Present</div>
+        <h3 data-sw="Mhasibu, Mkaguzi na Mshauri wa Kodi">Accountant, Auditor &amp; Tax Consultant</h3>
+        <div class="t-org">Phares K. Songo &amp; Co (PKSCO), Tabora</div>
+        <p data-sw="Hesabu, ukaguzi na ushauri wa kodi kwa wateja wa kampuni, pamoja na huduma ya kujitolea ya ushauri wa kodi.">Accounting, audit and tax consulting work for the firm's clients, alongside volunteer tax advisory service.</p>
+      </div>
+      <div class="t-item rv">
+        <div class="t-date" data-sw="Hadi sasa">Present</div>
+        <h3 data-sw="Mwanzilishi na Mratibu wa Programu">Founder &amp; Programme Coordinator</h3>
+        <div class="t-org">Phenicate Benevolent Hands Foundation</div>
+        <p data-sw="Naongoza mkakati wa programu, uchangishaji na ushirikiano wa wadau kwa ajili ya watoto na vijana.">Lead programme direction, fundraising and partner relationships for children and youth.</p>
+      </div>
+      <div class="t-item rv">
+        <div class="t-date" data-sw="Hadi sasa">Present</div>
+        <h3 data-sw="Mwanzilishi">Founder</h3>
+        <div class="t-org">Phenicate Pay Point</div>
+        <p data-sw="Naendesha huduma ya fedha na malipo kwa jamii ya Tabora.">Run a payment services business for the Tabora community.</p>
+      </div>
+      <div class="t-item rv">
+        <div class="t-date" data-sw="Hadi sasa">Present</div>
+        <h3 data-sw="Muumbaji wa Maudhui na Mshauri wa Vijana">Digital Creator &amp; Youth Mentor</h3>
+        <div class="t-org" data-sw="Kujitegemea · Instagram, Threads, Facebook">Independent · Instagram, Threads, Facebook</div>
+        <p data-sw="Video na maandiko ya Kiswahili na Kiingereza kuhusu ukuaji wa akili, nidhamu na kusudi.">Swahili and English videos and writing on mental growth, discipline and purpose.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="edu" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow" data-sw="Elimu na Ujuzi">Education &amp; Skills</div>
+      <h2 data-sw="Msingi wa kitaaluma">The academic foundation</h2>
+    </div>
+    <div class="two">
+      <div>
+        <div class="card rv" style="margin-bottom:20px">
+          <span class="badge" data-sw="2017 hadi 2020 · GPA 3.6 · Daraja la Pili la Juu">2017 to 2020 · GPA 3.6 · Upper Second Class</span>
+          <h3 data-sw="Shahada ya Sayansi katika Usimamizi wa Uzalishaji na Uendeshaji">BSc Production &amp; Operations Management</h3>
+          <div class="meta" data-sw="Chuo Kikuu Mzumbe, Kampasi Kuu, Morogoro">Mzumbe University, Main Campus, Morogoro</div>
+          <p style="color:var(--muted);font-size:16px" data-sw="Msisitizo: usimamizi wa miradi, uhakikisho wa ubora, uendeshaji na utafiti.">Focus: project management, quality control assurance, operations and applied research.</p>
+        </div>
+        <div class="card rv">
+          <h3 data-sw="Elimu ya Sekondari ya Juu">Advanced Secondary Education</h3>
+          <div class="meta" data-sw="Shule ya Sekondari Kyela, Mbeya · Darasa la 2017">Kyela High School, Mbeya · Class of 2017</div>
+        </div>
+      </div>
+      <div class="card rv">
+        <h3 data-sw="Ujuzi wa msingi">Core competencies</h3>
+        <div class="chips" style="margin-top:20px">
+          <span class="chip" data-sw="Ukaguzi wa hesabu">Financial auditing</span>
+          <span class="chip" data-sw="Uhasibu">Accounting</span>
+          <span class="chip" data-sw="Ushauri wa kodi">Tax consulting</span>
+          <span class="chip" data-sw="Usimamizi wa miradi">Project management</span>
+          <span class="chip" data-sw="Uhakikisho wa ubora">Quality control</span>
+          <span class="chip" data-sw="Uratibu wa programu">Programme coordination</span>
+          <span class="chip" data-sw="Uchangishaji">Fundraising</span>
+          <span class="chip" data-sw="Ushirikiano wa wadau">Partnerships</span>
+          <span class="chip" data-sw="Kuzungumza hadharani">Public speaking</span>
+          <span class="chip" data-sw="Ushauri wa vijana">Youth mentoring</span>
+          <span class="chip" data-sw="Kusimulia hadithi kidijitali">Digital storytelling</span>
+        </div>
+        <h3 style="margin-top:30px" data-sw="Lugha">Languages</h3>
+        <div class="chips" style="margin-top:14px"><span class="chip" data-sw="Kiswahili">Swahili</span><span class="chip" data-sw="Kiingereza">English</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="voice" class="voice">
+  <div class="wrap">
+    <div class="voice-grid">
+      <div class="rv">
+        <div class="eyebrow" data-sw="Sauti">Voice</div>
+        <h2 data-sw="Maneno yanayojenga">Words that build</h2>
+        <blockquote data-sw="Kufundisha Ukweli. Kuandika Maono. Kusema Uzima.">Teaching Truth. Writing Vision. Speaking Life.</blockquote>
+        <p class="lead" data-sw="Kila siku nashiriki ujumbe mfupi wa kuwakumbusha vijana kwamba nidhamu ndogo za kila siku hujenga maisha makubwa, na kwamba kusudi hugunduliwa kwa kutembea, si kwa kusubiri.">Every day I share short messages that remind young people that small daily disciplines build large lives, and that purpose is found by walking, not by waiting.</p>
+      </div>
+      <div class="themes rv">
+        <div class="theme"><b data-sw="Ukuaji wa Akili wa Kila Siku">Daily Mental Growth</b><span data-sw="Ujumbe wa nidhamu na mtazamo chanya.">Short lessons in discipline and mindset.</span></div>
+        <div class="theme"><b data-sw="Kusudi na Hatima">Purpose &amp; Destiny</b><span data-sw="Kuwasaidia vijana kugundua walichoitiwa kufanya.">Helping young people find what they were made to do.</span></div>
+        <div class="theme"><b data-sw="Imani na Moyo wa Kuhudumia">Faith &amp; Service</b><span data-sw="Ujumbe wa matumaini, upendo na kutoa.">Encouragement rooted in hope, love and giving.</span></div>
+      </div>
+    </div>
+    <div class="now rv">
+      <b data-sw="Karibuni">Coming up</b>
+      <p data-sw="Jumapili 27 Desemba 2026, saa 9 hadi saa 11 jioni, AGC Uzunguni, Tabora: JSC inafanya Kujenga Uwezo wa Uongozi, Mdahalo wa Wazungumzaji na Tuzo ya Mfano wa Wazungumzaji. Phenias ni mwenyeji na mratibu wa eneo.">Sunday 27 December 2026, 3 to 5 PM, AGC Uzunguni, Tabora: JEM'S Speakers Club holds Leadership Capacity Building, a Speakers Debate and the Speakers Exemplary Prize. Phenias is local host and coordinator.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div class="rv">
+      <div class="eyebrow" data-sw="Mawasiliano">Contact</div>
+      <h2 data-sw="Tufanye jambo jema pamoja">Let us do something good together</h2>
+      <p class="lead" style="margin-bottom:26px" data-sw="Karibu ukiwa na wazo la ushirikiano, unataka kusaidia watoto na vijana, ungependa mzungumzaji kwenye tukio lako, au unahitaji ushauri wa hesabu na kodi.">Reach out if you would like to partner, support children and youth, invite a speaker to your event, or ask about accounting and tax.</p>
+      <ul class="ways">
+        <li data-sw="Ushirikiano na michango kwa Phenicate Benevolent Hands Foundation">Partnerships and giving for Phenicate Benevolent Hands Foundation</li>
+        <li data-sw="Mwaliko wa kuzungumza au kuongoza mafunzo kwa vijana">Speaking and youth training invitations</li>
+        <li data-sw="Mazungumzo kuhusu hesabu, ukaguzi na kodi">Conversations about accounting, audit and tax</li>
+      </ul>
+    </div>
+    <div class="contact-list rv">
+      <a class="c-row" href="mailto:gusamoyo254@gmail.com"><i>@</i><div><small>Email</small><span>gusamoyo254@gmail.com</span></div></a>
+      <a class="c-row" href="https://wa.me/255756249366" target="_blank" rel="noopener"><i>WA</i><div><small>WhatsApp</small><span>+255 756 249 366</span></div></a>
+      <a class="c-row" href="https://www.instagram.com/pheniaspatrick/" target="_blank" rel="noopener"><i>IG</i><div><small>Instagram</small><span>@pheniaspatrick</span></div></a>
+      <a class="c-row" href="https://www.threads.com/@pheniaspatrick" target="_blank" rel="noopener"><i>TH</i><div><small>Threads</small><span>@pheniaspatrick</span></div></a>
+      <a class="c-row" href="https://www.facebook.com/pheniaspatrick.fedrick/" target="_blank" rel="noopener"><i>FB</i><div><small>Facebook</small><span>Phenias Fedrick</span></div></a>
+      <a class="c-row" href="https://tz.linkedin.com/in/phenias-fedrick-4838a120b" target="_blank" rel="noopener"><i>IN</i><div><small>LinkedIn</small><span>Phenias Fedrick</span></div></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><b>Phenias Patrick Fedrick</b> · Tabora, Tanzania · <span data-sw="Moyo wa kutumikia, akili ya namba.">A servant's heart, a mind for numbers.</span></div>
+</footer>
+
+<script>
+(function(){
+  // language toggle
+  var nodes=document.querySelectorAll('[data-sw]');
+  nodes.forEach(function(n){n.setAttribute('data-en',n.innerHTML)});
+  function setLang(l){
+    nodes.forEach(function(n){n.innerHTML=n.getAttribute(l==='sw'?'data-sw':'data-en')});
+    document.documentElement.lang=l;
+    document.getElementById('b-en').classList.toggle('on',l==='en');
+    document.getElementById('b-sw').classList.toggle('on',l==='sw');
+    try{localStorage.setItem('pf-lang',l)}catch(e){}
+  }
+  document.getElementById('b-en').onclick=function(){setLang('en')};
+  document.getElementById('b-sw').onclick=function(){setLang('sw')};
+  try{var s=localStorage.getItem('pf-lang');if(s==='sw')setLang('sw')}catch(e){}
+  // mobile menu
+  var links=document.getElementById('links');
+  document.getElementById('menu').onclick=function(){links.classList.toggle('open')};
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')links.classList.remove('open')});
+  // reveal on scroll
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
